@@ -1,0 +1,5 @@
+Los comandos aprendidos han sido los siguientes
+
+git cheout "Rama"
+git push origin "Rama en la que estas" para subir los cambios
+git init ("Iniciar un repositorio nuevo")
